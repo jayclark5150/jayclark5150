@@ -34,7 +34,7 @@ _Glenwood State Bank, Alexandria, MN_
 
 **IT Supervisor / Project Manager**11/2021 to 07/2025
 
-_Douglas Machine, Inc. (packaging machinery manufacturer), Alexandria, MN_
+_Douglas Machine, Inc., Alexandria, MN_
 
 - Led an IT staff of fifteen, including seven direct reports, and managed daily operations for cybersecurity, purchasing, vendor contracts, and cloud infrastructure in a manufacturing environment.
 - Owned disaster recovery planning and built a full failover disaster recovery site, with Veeam backup and immutable offsite copies.
