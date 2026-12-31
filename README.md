@@ -1,5 +1,5 @@
-<div style="text-align: center; line-height: 1.4;">
-  <div style="font-size: 2rem; font-weight: 700;">Jay Clark</div>
+<div align="center">
+  <h1>Jay Clark</h1>
   Alexandria, MN 56308<br>
   (320) 200-4282 | jay@michaelson-clark.com
 </div>
