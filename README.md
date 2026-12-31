@@ -1,5 +1,5 @@
-**Jay Clark** /
-Alexandria, MN 56308 /
+**Jay Clark** <br>
+Alexandria, MN 56308 <br>
 (320) 200-4282 | <jay@michaelson-clark.com>
 
 **SUMMARY**
